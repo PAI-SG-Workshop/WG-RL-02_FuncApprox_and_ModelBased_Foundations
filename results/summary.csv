@@ -1,0 +1,91 @@
+name,seed,solved,solved_episode,final_mean,final_std,eval_last,greedy_success_rate,final_rmse,V_start,final_avg_reward,final_pct_optimal,plan_length,evaluated,sweeps,wall_sec
+Deep_SARSA_CartPole,10,False,,9.7,1.2609520212918492,"[100000, 9.4, 0.0]",,,,,,,,,408.6
+Deep_SARSA_CartPole,11,False,,9.66,1.2507597691003658,"[100000, 9.4, 0.0]",,,,,,,,,407.5
+Deep_SARSA_CartPole,12,False,,9.54,1.260317420335052,"[100000, 9.4, 0.0]",,,,,,,,,409.2
+Deep_SARSA_CartPole,13,False,,9.87,1.1194194924156002,"[100000, 9.6, 0.0]",,,,,,,,,424.7
+Deep_SARSA_CartPole,14,False,,9.49,1.2609123680890755,"[100000, 9.8, 0.0]",,,,,,,,,424.2
+Deep_SARSA_FrozenLake,10,True,3014,0.94,0.23748684174075832,"[100000, 1.0, 1.0]",,,,,,,,,409.5
+Deep_SARSA_FrozenLake,11,True,2852,0.91,0.28618176042508364,"[100000, 1.0, 1.0]",,,,,,,,,410.1
+Deep_SARSA_FrozenLake,12,True,2893,0.92,0.2712931993250107,"[100000, 0.0, 0.0]",,,,,,,,,407.9
+Deep_SARSA_FrozenLake,13,True,2898,0.95,0.2179449471770337,"[100000, 0.0, 0.0]",,,,,,,,,407.2
+Deep_SARSA_FrozenLake,14,True,3030,0.93,0.2551470164434615,"[100000, 1.0, 1.0]",,,,,,,,,413.3
+Deep_SARSA_MountainCar,10,False,,-200.0,0.0,"[500000, -200.0, 0.0]",,,,,,,,,2085.1
+Deep_SARSA_MountainCar,11,False,,-200.0,0.0,"[500000, -200.0, 0.0]",,,,,,,,,2084.1
+Deep_SARSA_MountainCar,12,False,,-200.0,0.0,"[500000, -200.0, 0.0]",,,,,,,,,2082.7
+Deep_SARSA_MountainCar,13,False,,-200.0,0.0,"[500000, -200.0, 0.0]",,,,,,,,,1520.1
+Deep_SARSA_MountainCar,14,False,,-200.0,0.0,"[500000, -200.0, 0.0]",,,,,,,,,1515.9
+Dynamics_Model_HalfCheetah,10,,,,,,,,,,,,,,14.8
+Dynamics_Model_HalfCheetah,11,,,,,,,,,,,,,,13.8
+Dynamics_Model_HalfCheetah,12,,,,,,,,,,,,,,14.2
+Dynamics_Model_HalfCheetah,13,,,,,,,,,,,,,,14.0
+Dynamics_Model_HalfCheetah,14,,,,,,,,,,,,,,13.9
+Linear_SARSA_Tile_Coding_CartPole,10,False,,358.7,118.6147124095489,"[1139335, 362.6, 0.4]",,,,,,,,,95.5
+Linear_SARSA_Tile_Coding_CartPole,11,True,824,481.78,41.33729067077329,"[1823026, 458.8, 0.0]",,,,,,,,,150.7
+Linear_SARSA_Tile_Coding_CartPole,12,True,1212,461.81,70.95698626632898,"[1412920, 466.6, 0.6]",,,,,,,,,121.4
+Linear_SARSA_Tile_Coding_CartPole,13,True,803,461.17,65.79605687273366,"[1655349, 500.0, 1.0]",,,,,,,,,138.1
+Linear_SARSA_Tile_Coding_CartPole,14,True,782,477.85,55.587656003828755,"[1792403, 500.0, 1.0]",,,,,,,,,140.7
+Linear_SARSA_Tile_Coding_MountainCar,10,False,,-112.08,22.313529528068837,"[129912, -106.6, 1.0]",,,,,,,,,12.1
+Linear_SARSA_Tile_Coding_MountainCar,11,False,,-118.53,24.979373490942482,"[130372, -105.4, 1.0]",,,,,,,,,11.7
+Linear_SARSA_Tile_Coding_MountainCar,12,False,,-110.07,22.24556360266019,"[128651, -120.6, 1.0]",,,,,,,,,11.5
+Linear_SARSA_Tile_Coding_MountainCar,13,False,,-111.67,20.954262096289625,"[130766, -126.2, 1.0]",,,,,,,,,12.0
+Linear_SARSA_Tile_Coding_MountainCar,14,False,,-120.39,23.40593728095502,"[130373, -126.2, 1.0]",,,,,,,,,11.7
+MPC_Random_Shooting_CartPole,10,False,,138.46153846153845,110.06684359593311,,,,,,,,,,125.0
+MPC_Random_Shooting_CartPole,11,False,,150.0,90.8654683217631,,,,,,,,,,125.2
+MPC_Random_Shooting_CartPole,12,False,,180.0,130.1462254542943,,,,,,,,,,125.4
+MPC_Random_Shooting_CartPole,13,False,,147.54098360655738,81.09366650098825,,,,,,,,,,124.1
+MPC_Random_Shooting_CartPole,14,False,,147.54098360655738,78.4947682856179,,,,,,,,,,123.2
+MPC_Random_Shooting_HalfCheetah,10,False,,97.4370767076804,118.54107446396142,,,,,,,,,,279.8
+MPC_Random_Shooting_HalfCheetah,11,False,,86.06838997958062,135.30205942623599,,,,,,,,,,280.5
+MPC_Random_Shooting_HalfCheetah,12,False,,104.15699523327453,141.68748545989354,,,,,,,,,,267.7
+MPC_Random_Shooting_HalfCheetah,13,False,,103.40134178664712,104.51391763937788,,,,,,,,,,257.3
+MPC_Random_Shooting_HalfCheetah,14,False,,59.41037142403211,123.62341392902033,,,,,,,,,,258.0
+MuJoCo_Basics_InvertedPendulum,10,,,,,,,,,,,,,,0.1
+MuJoCo_Basics_InvertedPendulum,11,,,,,,,,,,,,,,0.11
+MuJoCo_Basics_InvertedPendulum,12,,,,,,,,,,,,,,0.1
+MuJoCo_Basics_InvertedPendulum,13,,,,,,,,,,,,,,0.09
+MuJoCo_Basics_InvertedPendulum,14,,,,,,,,,,,,,,0.09
+Multi_step_Prediction_HalfCheetah,10,,,,,,,,,,,,,,14.4
+Multi_step_Prediction_HalfCheetah,11,,,,,,,,,,,,,,14.5
+Multi_step_Prediction_HalfCheetah,12,,,,,,,,,,,,,,14.4
+Multi_step_Prediction_HalfCheetah,13,,,,,,,,,,,,,,14.6
+Multi_step_Prediction_HalfCheetah,14,,,,,,,,,,,,,,14.5
+Q_Network_CartPole,10,False,,9.61,1.1991246807567595,"[100000, 9.4, 0.0]",,,,,,,,,378.0
+Q_Network_CartPole,11,False,,9.8,1.0677078252031311,"[100000, 9.4, 0.0]",,,,,,,,,390.6
+Q_Network_CartPole,12,False,,9.56,1.022936948203554,"[100000, 9.6, 0.0]",,,,,,,,,397.4
+Q_Network_CartPole,13,False,,9.3,1.2529964086141667,"[100000, 9.4, 0.0]",,,,,,,,,394.9
+Q_Network_CartPole,14,False,,9.47,1.1700854669638454,"[100000, 9.8, 0.0]",,,,,,,,,404.1
+Q_Network_FrozenLake,10,True,2317,0.94,0.23748684174075835,"[100000, 1.0, 1.0]",,,,,,,,,420.4
+Q_Network_FrozenLake,11,True,2368,0.94,0.23748684174075835,"[100000, 1.0, 1.0]",,,,,,,,,416.1
+Q_Network_FrozenLake,12,True,2363,0.97,0.1705872210923198,"[100000, 1.0, 1.0]",,,,,,,,,409.3
+Q_Network_FrozenLake,13,True,2303,0.91,0.2861817604250837,"[100000, 1.0, 1.0]",,,,,,,,,413.8
+Q_Network_FrozenLake,14,True,2462,0.9,0.3,"[100000, 0.0, 0.0]",,,,,,,,,413.9
+Q_Network_MountainCar,10,False,,-200.0,0.0,"[500000, -200.0, 0.0]",,,,,,,,,2038.4
+Q_Network_MountainCar,11,False,,-200.0,0.0,"[500000, -200.0, 0.0]",,,,,,,,,2046.6
+Q_Network_MountainCar,12,False,,-200.0,0.0,"[500000, -200.0, 0.0]",,,,,,,,,2046.8
+Q_Network_MountainCar,13,False,,-200.0,0.0,"[500000, -200.0, 0.0]",,,,,,,,,2048.8
+Q_Network_MountainCar,14,False,,-200.0,0.0,"[500000, -200.0, 0.0]",,,,,,,,,2100.0
+Table_Q_Discretized_Acrobot,10,False,,-345.89,113.57261069465649,"[686795, -306.6, 1.0]",,,,,,,,,79.1
+Table_Q_Discretized_Acrobot,11,False,,-222.34,78.03207289313798,"[663840, -242.6, 1.0]",,,,,,,,,77.0
+Table_Q_Discretized_Acrobot,12,False,,-302.41,96.36649780914527,"[697921, -446.4, 0.6]",,,,,,,,,80.5
+Table_Q_Discretized_Acrobot,13,False,,-342.72,116.47807347307905,"[668461, -261.2, 1.0]",,,,,,,,,77.9
+Table_Q_Discretized_Acrobot,14,False,,-397.01,101.8997051026155,"[685706, -307.6, 0.8]",,,,,,,,,79.5
+Table_Q_Discretized_CartPole,10,True,2187,500.0,0.0,"[737775, 500.0, 1.0]",,,,,,,,,44.4
+Table_Q_Discretized_CartPole,11,True,2111,497.69,17.063818447229213,"[665784, 500.0, 1.0]",,,,,,,,,40.5
+Table_Q_Discretized_CartPole,12,True,2158,305.18,158.00451765693285,"[660733, 459.2, 0.6]",,,,,,,,,40.4
+Table_Q_Discretized_CartPole,13,True,2465,500.0,0.0,"[686481, 500.0, 1.0]",,,,,,,,,42.1
+Table_Q_Discretized_CartPole,14,True,2060,500.0,0.0,"[680547, 500.0, 1.0]",,,,,,,,,41.3
+Table_Q_Discretized_MountainCar,10,False,,-138.74,16.113112672603016,"[1677971, -139.2, 1.0]",,,,,,,,,105.6
+Table_Q_Discretized_MountainCar,11,False,,-144.2,11.30044246921332,"[1676062, -143.4, 1.0]",,,,,,,,,105.5
+Table_Q_Discretized_MountainCar,12,False,,-165.34,21.202933759270202,"[1686342, -163.8, 1.0]",,,,,,,,,106.7
+Table_Q_Discretized_MountainCar,13,False,,-147.88,9.550162302285756,"[1693281, -141.8, 1.0]",,,,,,,,,105.9
+Table_Q_Discretized_MountainCar,14,False,,-160.31,22.228672924850912,"[1666431, -132.0, 1.0]",,,,,,,,,102.7
+Table_Q_Discretized_MountainCarContinuous,10,False,,-0.50225,0.19020038774934186,"[998985, 0.0, 0.0]",,,,,,,,,45.1
+Table_Q_Discretized_MountainCarContinuous,11,False,,-0.48174999999999996,0.2085022481893181,"[998905, 0.0, 0.0]",,,,,,,,,45.5
+Table_Q_Discretized_MountainCarContinuous,12,False,,-0.5052500000000001,0.21069216288224868,"[998740, 0.0, 0.0]",,,,,,,,,45.0
+Table_Q_Discretized_MountainCarContinuous,13,False,,-0.52175,0.22777881266702574,"[998445, 0.0, 0.0]",,,,,,,,,44.9
+Table_Q_Discretized_MountainCarContinuous,14,False,,-0.48175000000000007,0.19195881719785626,"[998423, 0.0, 0.0]",,,,,,,,,45.2
+Table_Q_Discretized_Pendulum,10,False,,-663.0127738624504,438.7354845244613,"[400000, -623.3315357506239, 0.0]",,,,,,,,,27.4
+Table_Q_Discretized_Pendulum,11,False,,-663.0419163705852,470.86579596842785,"[400000, -252.78115599645997, 0.0]",,,,,,,,,27.5
+Table_Q_Discretized_Pendulum,12,False,,-673.1108497713525,417.1880766932264,"[400000, -377.9012489898047, 0.0]",,,,,,,,,27.7
+Table_Q_Discretized_Pendulum,13,False,,-570.6807334519749,459.4698926130372,"[400000, -434.39280900275645, 0.0]",,,,,,,,,27.8
+Table_Q_Discretized_Pendulum,14,False,,-534.6606731893479,424.0529174903085,"[400000, -727.2244275602851, 0.0]",,,,,,,,,27.3
